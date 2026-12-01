@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Assistant dépannage CVC",
+  "short_name": "Assistant CVC",
+  "description": "Recherche de codes défauts et aides au dépannage CVC.",
+  "lang": "fr-FR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#edf2f5",
+  "theme_color": "#075b75",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
