@@ -1,4 +1,4 @@
-const CACHE_NAME = 'assistant-cvc-shell-v1';
+const CACHE_NAME = 'assistant-cvc-shell-v2';
 const APP_SHELL = [
   './',
   './index.html',
